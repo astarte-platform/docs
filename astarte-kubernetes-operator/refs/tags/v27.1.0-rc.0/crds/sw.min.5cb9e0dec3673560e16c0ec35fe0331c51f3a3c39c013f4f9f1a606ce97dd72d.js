@@ -1,0 +1,1 @@
+navigator.serviceWorker&&navigator.serviceWorker.register("/astarte-kubernetes-operator/refs/tags/v27.1.0-rc.0/crds/sw.js",{scope:"/astarte-kubernetes-operator/refs/tags/v27.1.0-rc.0/crds/"})
