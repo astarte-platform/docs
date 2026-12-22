@@ -5,8 +5,8 @@ var annotated_dup =
         [ "AstarteInterface", "class_astarte_device_s_d_k_1_1_protocol_1_1_astarte_interface.html", null ],
         [ "AstarteInterfaceMapping", "class_astarte_device_s_d_k_1_1_protocol_1_1_astarte_interface_mapping.html", null ],
         [ "AstarteInterfaceModel", "class_astarte_device_s_d_k_1_1_protocol_1_1_astarte_interface_model.html", null ],
-        [ "IAstarteProtocol", "interface_astarte_device_s_d_k_1_1_protocol_1_1_i_astarte_protocol.html", "interface_astarte_device_s_d_k_1_1_protocol_1_1_i_astarte_protocol" ],
-        [ "Mapping", "class_astarte_device_s_d_k_1_1_protocol_1_1_mapping.html", null ]
+        [ "Mapping", "class_astarte_device_s_d_k_1_1_protocol_1_1_mapping.html", null ],
+        [ "IAstarteProtocol", "interface_astarte_device_s_d_k_1_1_protocol_1_1_i_astarte_protocol.html", "interface_astarte_device_s_d_k_1_1_protocol_1_1_i_astarte_protocol" ]
       ] ]
     ] ],
     [ "AstarteDeviceSDKCSharp", "namespace_astarte_device_s_d_k_c_sharp.html", [
@@ -29,16 +29,27 @@ var annotated_dup =
       [ "Device", "namespace_astarte_device_s_d_k_c_sharp_1_1_device.html", [
         [ "AstarteDevice", "class_astarte_device_s_d_k_c_sharp_1_1_device_1_1_astarte_device.html", "class_astarte_device_s_d_k_c_sharp_1_1_device_1_1_astarte_device" ]
       ] ],
+      [ "Transport", "namespace_astarte_device_s_d_k_c_sharp_1_1_transport.html", [
+        [ "MQTT", "namespace_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_m_q_t_t.html", [
+          [ "AstarteMqttTransport", "class_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_m_q_t_t_1_1_astarte_mqtt_transport.html", null ],
+          [ "AstarteMqttV1Transport", "class_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_m_q_t_t_1_1_astarte_mqtt_v1_transport.html", "class_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_m_q_t_t_1_1_astarte_mqtt_v1_transport" ],
+          [ "IMqttConnectionInfo", "interface_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_m_q_t_t_1_1_i_mqtt_connection_info.html", null ],
+          [ "MutualSSLAuthenticationMqttConnectionInfo", "class_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_m_q_t_t_1_1_mutual_s_s_l_authentication_mqtt_connection_info.html", null ]
+        ] ],
+        [ "IAstarteTransportEventListener", "interface_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_i_astarte_transport_event_listener.html", null ],
+        [ "AstarteTransport", "class_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_astarte_transport.html", "class_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_astarte_transport" ],
+        [ "AstarteTransportException", "class_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_astarte_transport_exception.html", null ]
+      ] ],
       [ "Migrations", "namespace_astarte_device_s_d_k_c_sharp_1_1_migrations.html", [
-        [ "AddAstarteFailedMessageAstarteFailedMessageEntryTable", "class_astarte_device_s_d_k_c_sharp_1_1_migrations_1_1_add_astarte_failed_message_astarte_failed_message_entry_table.html", null ],
+        [ "InitialCreate", "class_astarte_device_s_d_k_c_sharp_1_1_migrations_1_1_initial_create.html", null ],
         [ "AddAstarteGenericPropertyEntryTable", "class_astarte_device_s_d_k_c_sharp_1_1_migrations_1_1_add_astarte_generic_property_entry_table.html", null ],
-        [ "AddColumnExpiry", "class_astarte_device_s_d_k_c_sharp_1_1_migrations_1_1_add_column_expiry.html", null ],
-        [ "AddColumnProcessed", "class_astarte_device_s_d_k_c_sharp_1_1_migrations_1_1_add_column_processed.html", null ],
         [ "AddInterfaceMajor", "class_astarte_device_s_d_k_c_sharp_1_1_migrations_1_1_add_interface_major.html", null ],
+        [ "AddAstarteFailedMessageAstarteFailedMessageEntryTable", "class_astarte_device_s_d_k_c_sharp_1_1_migrations_1_1_add_astarte_failed_message_astarte_failed_message_entry_table.html", null ],
+        [ "AddColumnExpiry", "class_astarte_device_s_d_k_c_sharp_1_1_migrations_1_1_add_column_expiry.html", null ],
         [ "AddMessageGuidColumn", "class_astarte_device_s_d_k_c_sharp_1_1_migrations_1_1_add_message_guid_column.html", null ],
         [ "AddUniqueGuid", "class_astarte_device_s_d_k_c_sharp_1_1_migrations_1_1_add_unique_guid.html", null ],
-        [ "AstarteDbContextModelSnapshot", "class_astarte_device_s_d_k_c_sharp_1_1_migrations_1_1_astarte_db_context_model_snapshot.html", null ],
-        [ "InitialCreate", "class_astarte_device_s_d_k_c_sharp_1_1_migrations_1_1_initial_create.html", null ]
+        [ "AddColumnProcessed", "class_astarte_device_s_d_k_c_sharp_1_1_migrations_1_1_add_column_processed.html", null ],
+        [ "AstarteDbContextModelSnapshot", "class_astarte_device_s_d_k_c_sharp_1_1_migrations_1_1_astarte_db_context_model_snapshot.html", null ]
       ] ],
       [ "Protocol", "namespace_astarte_device_s_d_k_c_sharp_1_1_protocol.html", [
         [ "AstarteEvents", "namespace_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_astarte_events.html", [
@@ -68,6 +79,7 @@ var annotated_dup =
         [ "AstarteDeviceDatastreamInterface", "class_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_astarte_device_datastream_interface.html", null ],
         [ "AstarteDevicePropertyInterface", "class_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_astarte_device_property_interface.html", null ],
         [ "AstarteGlobalEventListener", "class_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_astarte_global_event_listener.html", "class_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_astarte_global_event_listener" ],
+        [ "IAstartePropertyEventListener", "interface_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_i_astarte_property_event_listener.html", "interface_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_i_astarte_property_event_listener" ],
         [ "AstarteInterfaceDatastreamMapping", "class_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_astarte_interface_datastream_mapping.html", null ],
         [ "AstartePropertyInterface", "class_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_astarte_property_interface.html", null ],
         [ "AstarteServerAggregateDatastreamInterface", "class_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_astarte_server_aggregate_datastream_interface.html", null ],
@@ -75,19 +87,7 @@ var annotated_dup =
         [ "AstarteServerPropertyInterface", "class_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_astarte_server_property_interface.html", null ],
         [ "IAstarteAggregateDataStreamer", "interface_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_i_astarte_aggregate_data_streamer.html", null ],
         [ "IAstarteDataStreamer", "interface_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_i_astarte_data_streamer.html", "interface_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_i_astarte_data_streamer" ],
-        [ "IAstartePropertyEventListener", "interface_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_i_astarte_property_event_listener.html", "interface_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_i_astarte_property_event_listener" ],
         [ "IAstartePropertySetter", "interface_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_i_astarte_property_setter.html", "interface_astarte_device_s_d_k_c_sharp_1_1_protocol_1_1_i_astarte_property_setter" ]
-      ] ],
-      [ "Transport", "namespace_astarte_device_s_d_k_c_sharp_1_1_transport.html", [
-        [ "MQTT", "namespace_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_m_q_t_t.html", [
-          [ "AstarteMqttTransport", "class_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_m_q_t_t_1_1_astarte_mqtt_transport.html", null ],
-          [ "AstarteMqttV1Transport", "class_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_m_q_t_t_1_1_astarte_mqtt_v1_transport.html", "class_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_m_q_t_t_1_1_astarte_mqtt_v1_transport" ],
-          [ "IMqttConnectionInfo", "interface_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_m_q_t_t_1_1_i_mqtt_connection_info.html", null ],
-          [ "MutualSSLAuthenticationMqttConnectionInfo", "class_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_m_q_t_t_1_1_mutual_s_s_l_authentication_mqtt_connection_info.html", null ]
-        ] ],
-        [ "AstarteTransport", "class_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_astarte_transport.html", "class_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_astarte_transport" ],
-        [ "AstarteTransportException", "class_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_astarte_transport_exception.html", null ],
-        [ "IAstarteTransportEventListener", "interface_astarte_device_s_d_k_c_sharp_1_1_transport_1_1_i_astarte_transport_event_listener.html", null ]
       ] ],
       [ "Utilities", "namespace_astarte_device_s_d_k_c_sharp_1_1_utilities.html", [
         [ "AstarteDeviceIdUtils", "class_astarte_device_s_d_k_c_sharp_1_1_utilities_1_1_astarte_device_id_utils.html", null ],
