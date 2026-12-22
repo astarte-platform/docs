@@ -117,7 +117,7 @@ void&#160;</td><td class="memItemRight" valign="bottom"><b>InsertVolatile</b> (s
 <tr class="memitem:a5e57b21dbafd54a4247dad639ecf9bba" id="r_a5e57b21dbafd54a4247dad639ecf9bba"><td class="memItemLeft" align="right" valign="top">async Task&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e57b21dbafd54a4247dad639ecf9bba">Reject</a> (<a class="el" href="class_astarte_device_s_d_k_c_sharp_1_1_data_1_1_astarte_failed_message_entry.html">AstarteFailedMessageEntry</a> failedMessages)</td></tr>
 <tr class="memitem:a7afeb2aaebc0921acd07959d1534c897" id="r_a7afeb2aaebc0921acd07959d1534c897"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7afeb2aaebc0921acd07959d1534c897">RejectCache</a> (<a class="el" href="class_astarte_device_s_d_k_c_sharp_1_1_data_1_1_astarte_failed_message_entry.html">AstarteFailedMessageEntry</a> failedMessages)</td></tr>
 <tr class="memitem:abda3d543935e8b3e78e0e2a75f59c123" id="r_abda3d543935e8b3e78e0e2a75f59c123"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abda3d543935e8b3e78e0e2a75f59c123">IsExpired</a> (long expire)</td></tr>
-<tr class="memitem:a80690bf8d95315a5029d4f3799321d78" id="r_a80690bf8d95315a5029d4f3799321d78"><td class="memItemLeft" align="right" valign="top">async Task&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80690bf8d95315a5029d4f3799321d78">SaveQueuedMessageAsync</a> (ManagedMqttApplicationMessage message)</td></tr>
+<tr class="memitem:aea97a8df0cf8da18deb068c30e4e7c93" id="r_aea97a8df0cf8da18deb068c30e4e7c93"><td class="memItemLeft" align="right" valign="top">async Task&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aea97a8df0cf8da18deb068c30e4e7c93">SaveQueuedMessageAsync</a> (ManagedMqttApplicationMessage message, AstarteInterfaceDatastreamMapping.MappingRetention retention, int expiry=0)</td></tr>
 <tr class="memitem:abec313c7368fdf2d0b7043ef758fb983" id="r_abec313c7368fdf2d0b7043ef758fb983"><td class="memItemLeft" align="right" valign="top">async Task&lt; IList&lt; ManagedMqttApplicationMessage &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abec313c7368fdf2d0b7043ef758fb983">LoadQueuedMessagesAsync</a> ()</td></tr>
 <tr class="memitem:a80e9bc4400c7318478976ffc27cd2d9e" id="r_a80e9bc4400c7318478976ffc27cd2d9e"><td class="memItemLeft" align="right" valign="top">async Task&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80e9bc4400c7318478976ffc27cd2d9e">DeleteByGuidAsync</a> (Guid applicationMessageId)</td></tr>
 <tr class="memitem:a38626e11c76c575cee95c41f37a3cadd" id="r_a38626e11c76c575cee95c41f37a3cadd"><td class="memItemLeft" align="right" valign="top">async Task&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a38626e11c76c575cee95c41f37a3cadd">MarkAsProcessed</a> (Guid applicationMessageId)</td></tr>
@@ -322,8 +322,8 @@ Task&#160;</td><td class="memItemRight" valign="bottom"><b>InsertStored</b> (Str
 
 </div>
 </div>
-<a id="a80690bf8d95315a5029d4f3799321d78" name="a80690bf8d95315a5029d4f3799321d78"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a80690bf8d95315a5029d4f3799321d78">&#9670;&#160;</a></span>SaveQueuedMessageAsync()</h2>
+<a id="aea97a8df0cf8da18deb068c30e4e7c93" name="aea97a8df0cf8da18deb068c30e4e7c93"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea97a8df0cf8da18deb068c30e4e7c93">&#9670;&#160;</a></span>SaveQueuedMessageAsync()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -334,8 +334,17 @@ Task&#160;</td><td class="memItemRight" valign="bottom"><b>InsertStored</b> (Str
         <tr>
           <td class="memname">async Task AstarteDeviceSDKCSharp.Data.AstarteFailedMessageStorage.SaveQueuedMessageAsync </td>
           <td>(</td>
-          <td class="paramtype">ManagedMqttApplicationMessage</td>          <td class="paramname"><span class="paramname"><em>message</em></span></td><td>)</td>
+          <td class="paramtype">ManagedMqttApplicationMessage</td>          <td class="paramname"><span class="paramname"><em>message</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">AstarteInterfaceDatastreamMapping.MappingRetention</td>          <td class="paramname"><span class="paramname"><em>retention</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>expiry</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
         </tr>
       </table>
   </td>
